@@ -47,7 +47,7 @@ function sync(){
  if(wasHidden||location.hash.slice(1)!==key)dest.scrollIntoView({behavior:'instant',block:'start'});
 }
 window.addEventListener('hashchange',sync);if(location.hash)sync();
-$$('.result-item').forEach(a=>a.addEventListener('click',()=>{
+$$('.result-item,.offering .case-links a').forEach(a=>a.addEventListener('click',()=>{
  const dest=$(a.hash);
  if(dest?.hidden)filter('all');
 }));
