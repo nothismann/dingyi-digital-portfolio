@@ -39,14 +39,14 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;background:v
 .caption{margin-top:12px}.caption p,.side{font-size:14px;margin-top:2px}.caption .ico{width:22px;height:22px}
 .roleline{margin-top:46px;padding-top:28px;display:block}.roleline h4{margin-top:19px;font-size:17px;margin-bottom:3px}
 .site-image{aspect-ratio:1.25}.site .caption h3{font-size:20px}.site .caption p{font-size:14px}
-.seo-main,.seo-detail details>div,.bio{grid-template-columns:1fr;gap:23px}
+.seo-main,.bio{grid-template-columns:1fr;gap:23px}
 .seo-main{margin:32px 0}.impact{font-size:63px}.seo-text h3{margin:4px 0 0;font-size:25px}
-summary{grid-template-columns:auto 28px;gap:6px;line-height:1.5;padding-block:20px}
-summary span{grid-column:1;font-size:15px}summary svg{grid-area:1/2/3/3}
-.seo-detail details>div{padding:0 0 20px}.proof span{font-size:13px;margin-top:9px}
+
+.proof span{font-size:13px;margin-top:9px}
 footer{padding-top:53px}.contact-row{align-items:start;flex-direction:column;gap:16px}.contact-row h2+p{margin-top:18px;font-size:15px}
 .contact-row a{font-size:clamp(18px,5.4vw,28px)}.end{margin-top:50px;font-size:13px}
-.modal-top{padding:12px 19px}.story,.preview{padding:21px}.storyline{font-size:13px}.story p{font-size:15px}.story .note{font-size:13px}.story dl{gap:12px}.story dt{font-size:12px}.story dd{font-size:18px}.panel{max-height:85dvh}
+.modal-top{padding:12px 19px}.preview{padding:16px}
+.panel{max-height:85dvh}
 }
 @media(max-width:480px){.filters{width:100%}.filters button{flex:1 1 auto;padding:8px 7px}}
 @media(max-width:365px){.brand span{display:none}.filters button{font-size:12px;padding-inline:5px}.metric>span{font-size:12px}}
