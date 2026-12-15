@@ -9,7 +9,7 @@
 .pitch h1 i{display:block;width:.185em;height:.185em;background:var(--tone);border-radius:50%;transform:translate(.1em,.01em)}
 .pitch p{font-size:clamp(16px,1.29vw,22px);line-height:1.84;line-break:strict;text-wrap:pretty;max-width:25.5em}
 .pitch .identity{font-weight:650;letter-spacing:-.01em}
-.pitch .summary{margin-top:6px;color:#484b45;text-wrap:pretty;max-width:27em}
+.pitch .summary{margin-top:6px;color:#484b45;text-wrap:balance;max-width:27em}
 .actions{gap:clamp(20px,2vw,40px);margin-top:clamp(28px,2.6vw,45px)}
 .actions .go{margin:0;background:var(--hero-ink)}
 .actions .go:hover{background:var(--tone)}
@@ -116,8 +116,6 @@
 }
 @media print{.actions,.case-links,.result-item .ico{display:none}.career,.offering,.terms{break-inside:avoid}.front{padding-block:35px}}
 /* Personal engagement and scope */
-.pitch .mode{display:flex;align-items:center;gap:13px;color:var(--tone);font-size:clamp(14px,1.05vw,17px);line-height:1.5;font-weight:600;margin-top:18px}
-.mode span{height:13px;width:1px;background:currentColor;opacity:.5}
 .pitch .actions{margin-top:24px}
 .personal .direct{font-size:clamp(17px,1.32vw,22px);line-height:1.85;max-width:21em;color:#3f433d;margin-top:24px;text-wrap:pretty}
 .advantage h3{font-size:clamp(20px,1.53vw,26px);line-height:1.55;letter-spacing:-.01em;font-weight:660;color:var(--hero-ink);margin:0 0 6px}
@@ -126,7 +124,7 @@
  .personal .direct{font-size:16px;max-width:34em;margin-top:14px}
  .terms{margin-top:28px}.advantage h3{font-size:19px}
  .advantage+.advantage{padding-top:18px;margin-top:18px}
- .pitch .mode{margin-top:14px;font-size:14px}.pitch .actions{margin-top:18px}
+ .pitch .actions{margin-top:18px}
 }
 @media(max-width:1110px){.pitch .summary br{display:none}}
 .offering li{display:flex;flex-wrap:wrap;align-content:flex-start;align-items:baseline;scroll-margin-top:22px}
