@@ -71,3 +71,21 @@ filters?.addEventListener('click',e=>{
  if(!motion.matches||!e.target.closest('button'))return;
  $$('.case:not([hidden])').forEach((node,i)=>node.animate([{transform:'translateY(16px)'},{transform:'translateY(0)'}],{duration:420,delay:Math.min(i,2)*55,easing:'cubic-bezier(.2,.7,.2,1)'}));
 });
+
+$$('.cdp-demo .proof').forEach(button=>button.addEventListener('click',()=>{
+  const panel = inside.querySelector('.preview');
+  if (panel && panel.scrollWidth > panel.clientWidth) {
+    panel.scrollLeft = Math.round(panel.scrollWidth * .16);
+    $('#modalHead').textContent = button.querySelector('img').alt.split('，')[0] + '｜示範資料，可滑動查看';
+  }
+}));
+const cdpChoices = $$('.cdp-switch button');
+for (const choice of cdpChoices) {
+  choice.addEventListener('click', () => {
+    for (const item of cdpChoices) {
+      const selected = item === choice;
+      item.setAttribute('aria-pressed', String(selected));
+      document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
+    }
+  });
+}

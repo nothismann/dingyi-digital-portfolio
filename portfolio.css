@@ -150,16 +150,45 @@
 .offering .crm-intro p{margin:12px 0 0}
 .pitch .crm-link{white-space:nowrap;color:#af300b;font-weight:650;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .crm-intro strong{white-space:nowrap;color:#b2300b;font-weight:700}
-.crm-flow,.crm-flow dd{margin:0}
-.crm-flow div+div{margin-top:16px;padding-top:16px;border-top:1px solid var(--soft-line)}
-.crm-flow dt{font-size:clamp(17px,1.3vw,21px);font-weight:700;line-height:1.45}
-.crm-flow dd{font-size:clamp(15px,1.12vw,18px);line-height:1.8;margin-top:5px;color:#43453f;text-wrap:pretty}
-@media(max-width:900px){
+
+.offering #crm{grid-template-columns:.77fr 1.23fr;gap:5%;scroll-margin-top:24px}
+#scope{line-height:1.34;text-wrap:balance}
+.crm-intro,.cdp-demo{min-width:0}
+.offering .crm-intro p{margin:16px 0 0}
+.cdp-demo h4{margin:2px 0 14px;font-weight:680;font-size:clamp(19px,1.54vw,24px);line-height:1.4}
+.cdp-switch{display:flex;border-bottom:1px solid var(--soft-line);gap:clamp(16px,2.1vw,34px);margin-bottom:16px}
+.cdp-switch button{color:#52534e;padding:10px 0;border-bottom:2px solid transparent;font-weight:580;font-size:16px;line-height:1.5;margin-bottom:-1px}
+.cdp-switch button[aria-pressed=true]{border-color:var(--tone);color:#aa310d}
+.cdp-switch button:hover{color:#aa310d}
+.cdp-demo figure{margin:0}
+.cdp-demo .proof{position:relative;display:block;overflow:hidden;aspect-ratio:1.65;background:white;border-radius:6px;border:1px solid var(--soft-line);cursor:zoom-in}
+.cdp-demo .proof img{height:100%;width:100%;object-fit:cover;object-position:center top;display:block;border:0}
+.cdp-demo .proof:after{content:'＋';font:500 24px/1.45 system-ui;position:absolute;bottom:9px;right:9px;width:36px;height:36px;text-align:center;color:white;background:#22251f;border-radius:50%}
+.cdp-demo .proof:hover:after{background:#ae310c}
+.cdp-demo figcaption{font-size:16px;color:var(--hero-ink);line-height:1.8;margin-top:14px;text-wrap:pretty}
+.crm-contact{display:inline-flex;gap:12px;align-items:center;margin-top:22px;border-radius:50px;padding:12px 22px;color:white;background:#22251f;font-weight:600;font-size:15px}
+.crm-contact:hover{background:#a5300c}
+.crm-contact svg{width:17px;height:17px}
+.crm-intro .cdp-note{margin-top:15px}
+.cdp-note{font-size:13px;color:#5c6058;line-height:1.55;margin-top:6px}
+#modal:has(img[src*="cdp-"]){width:min(1480px,95vw)}
+#modal:has(img[src*="cdp-"]) .preview{padding:0;overflow:auto}
+#modal:has(img[src*="cdp-"]) .preview img{width:100%;max-width:none}
+@media(max-width:980px){
  .offering #crm{grid-template-columns:1fr;gap:24px}
  .crm-intro h3 span{margin:10px 0 14px;font-size:clamp(28px,7vw,38px)}
- .crm-flow dd{font-size:16px}
+ .cdp-demo{border-top:1px solid var(--soft-line);padding-top:18px}
 }
 @media(max-width:740px){
- .offering #crm{padding:22px 18px 24px}
- .crm-flow{padding-top:18px;border-top:1px solid var(--soft-line)}
+ .offering #crm{padding:22px 16px}
+ .cdp-switch{justify-content:space-between;gap:0}
+ .cdp-switch button{font-size:clamp(14px,4vw,16px)}
+ .cdp-demo .proof:after{font-size:19px;width:28px;height:28px}
+ .cdp-demo .proof{aspect-ratio:1.5}
+ .cdp-demo h4{margin-bottom:6px}
+ .pitch .summary{line-height:1.75}
+ #modal:has(img[src*="cdp-"]) .preview img{width:1040px}
+ #modal:has(img[src*="cdp-"]) .preview{max-height:65dvh}
+ #modal:has(img[src*="cdp-"]) #modalHead{font-size:14px;line-height:1.55}
+ #scope{font-size:clamp(24px,6.8vw,34px)}
 }
